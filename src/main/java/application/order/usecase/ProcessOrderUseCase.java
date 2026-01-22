@@ -7,7 +7,7 @@ import application.order.chain.ApplyVipDiscountStep;
 import application.order.chain.OrderStep;
 import domain.order.FraudPolicy;
 import domain.order.Order;
-import domain.order.StockPolity;
+import domain.order.StockPolicy;
 import domain.order.VipDiscountPolicy;
 
 public class ProcessOrderUseCase {
@@ -15,7 +15,7 @@ public class ProcessOrderUseCase {
 	private OrderStep chain;
 	
 	public ProcessOrderUseCase() {
-		OrderStep stock = new ApplyStockPolicyStep(new StockPolity());
+		OrderStep stock = new ApplyStockPolicyStep(new StockPolicy());
 		OrderStep fraud = new ApplyFraudPolicyStep(new FraudPolicy());
 		OrderStep vip = new ApplyVipDiscountStep(new VipDiscountPolicy());
 		OrderStep confirm = new ApplyConfirmStep();

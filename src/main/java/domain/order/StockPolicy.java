@@ -1,6 +1,6 @@
 package domain.order;
 
-public class StockPolity implements OrderPolicy {
+public class StockPolicy implements OrderPolicy {
 
 	@Override
 	public void apply(
